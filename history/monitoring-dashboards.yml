@@ -1,7 +1,7 @@
 url: https://grafana.stacplanet.pdssp.eu
-status: degraded
+status: up
 code: 200
-responseTime: 4113
-lastUpdated: 2026-12-12T17:25:51.106Z
+responseTime: 1050
+lastUpdated: 2026-12-13T06:58:09.319Z
 startTime: 2026-05-19T14:19:03.464Z
 generator: Upptime <https://github.com/upptime/upptime>
